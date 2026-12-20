@@ -19,7 +19,7 @@ public class loginTest2 extends BaseTest {
         HomePage homePage=new HomePage(page);
         test.info("Sucessfully login to site");
         loginpage.loginButton("Admin","admin123");
-        test.info("landing on home page");
+        test.info("landing on home page New change");
         homePage.clickTimeLink();
 
     }
